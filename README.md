@@ -60,7 +60,6 @@ More projects and live products: [m3taz-ahmed.github.io](https://m3taz-ahmed.git
 
 - **[aiZee](https://github.com/m3taz-ahmed/aizee)** — *Your AI agent ships hallucinated APIs and secrets. aiZee blocks them.* Policy, budget, guardrails and audit enforced on the action path for Cursor, Claude Code, Copilot, Windsurf, and MCP. MIT · [PyPI](https://pypi.org/project/aizee/).
 - **[AppLane](https://github.com/m3taz-ahmed/AppLane)** — per-application network routing for Windows (route apps through Wi-Fi, Ethernet, or VPN).
-- **[Sahra Games](https://github.com/m3taz-ahmed/sahra-games)** — Egyptian party games (المندس MUNDAS) — privacy policy & store assets.
 - **Architecture case studies** — 7 public repos listed above.
 
 ---
