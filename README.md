@@ -4,9 +4,9 @@
 
 **Cairo, Egypt** | ✉️ m3taz.ahmed@gmail.com | 🔗 [LinkedIn](https://linkedin.com/in/m3taz-ahmed/) | 💻 [Portfolio](https://m3taz-ahmed.github.io/)
 
-[![aiZee](https://img.shields.io/badge/aiZee-v6.5.0-6C63FF?style=for-the-badge)](https://github.com/m3taz-ahmed/aizee)
-[![Tests](https://img.shields.io/badge/tests-7400%2B%20passed-00C896?style=for-the-badge)](https://github.com/m3taz-ahmed/aizee)
-[![Coverage](https://img.shields.io/badge/coverage-100%25-10B981?style=for-the-badge)](https://github.com/m3taz-ahmed/aizee)
+[![aiZee](https://img.shields.io/github/v/release/m3taz-ahmed/aizee?style=for-the-badge&label=aiZee&color=6C63FF)](https://github.com/m3taz-ahmed/aizee/releases)
+[![CI](https://img.shields.io/github/actions/workflow/status/m3taz-ahmed/aizee/validate.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/m3taz-ahmed/aizee/actions/workflows/validate.yml)
+[![PyPI](https://img.shields.io/pypi/v/aizee?style=for-the-badge&label=pip%20install%20aizee&color=00C896)](https://pypi.org/project/aizee/)
 [![License](https://img.shields.io/badge/license-MIT-3B82F6?style=for-the-badge)](https://github.com/m3taz-ahmed/aizee/blob/main/LICENSE)
 
 ---
@@ -41,7 +41,7 @@ More projects and live products: [m3taz-ahmed.github.io](https://m3taz-ahmed.git
 - **IshraqMed:** 35% increase in patient bookings through real-time scheduling and notifications.
 - **Business Belarabi:** 200+ businesses onboarded in the first quarter.
 - **PPC Internal Audit:** 100% data consistency and automated quarterly compliance reporting.
-- **aiZee v6.5.0:** 29 personas · 151 skills · 65 workflows · 269 tech-stack refs · 7400+ tests · 100% coverage.
+- **aiZee:** policy-enforcement layer for AI coding agents — every merge passes a CI-enforced 100% coverage gate; continuously released on PyPI.
 
 ---
 
@@ -58,7 +58,7 @@ More projects and live products: [m3taz-ahmed.github.io](https://m3taz-ahmed.git
 
 ## Open Source
 
-- **[aiZee](https://github.com/m3taz-ahmed/aizee)** — *Your AI agent ships hallucinated APIs and secrets. aiZee blocks them.* Policy, budget, guardrails and audit enforced on the action path for Cursor, Claude Code, Copilot, Windsurf, and MCP. **v6.5.0** · 29 personas · 151 skills · 65 workflows · 7400+ tests · MIT.
+- **[aiZee](https://github.com/m3taz-ahmed/aizee)** — *Your AI agent ships hallucinated APIs and secrets. aiZee blocks them.* Policy, budget, guardrails and audit enforced on the action path for Cursor, Claude Code, Copilot, Windsurf, and MCP. MIT · [PyPI](https://pypi.org/project/aizee/).
 - **[AppLane](https://github.com/m3taz-ahmed/AppLane)** — per-application network routing for Windows (route apps through Wi-Fi, Ethernet, or VPN).
 - **[Sahra Games](https://github.com/m3taz-ahmed/sahra-games)** — Egyptian party games (المندس MUNDAS) — privacy policy & store assets.
 - **Architecture case studies** — 7 public repos listed above.
